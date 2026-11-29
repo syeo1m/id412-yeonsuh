@@ -7,3 +7,6 @@ certificates/
 .DS_Store
 *.tsbuildinfo
 next-env.d.ts
+
+# Python environment for app/pre/camera
+.venv-camera/
